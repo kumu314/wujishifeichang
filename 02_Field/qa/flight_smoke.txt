@@ -1,0 +1,3 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+PASS: briefing, premature rotation, takeoff threshold, climb to 25, card panels, quiz, restart, overrun, replay

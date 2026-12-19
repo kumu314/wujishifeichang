@@ -1,0 +1,6 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+brief button bounds: []
+archive button bounds: []
+Threshold handoff: speed=27.95 stage=2 feedback=已离地。抬头再保持一小会，到达目标高度。
+PASS key/pointer events, five tabs, quiz, restart, quick handoff passes, expired handoff rejects
