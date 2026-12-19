@@ -1,0 +1,4 @@
+﻿file,triangles,bytes,nodes,materials,surfaces,sha256
+assets/airfield.glb,2352,134468,2,10,10,3f7d8dab894ff02e97d9e82e63c793f1f1b1c3f7e3c111a7bf65d68ce6812bce
+assets/trainer.glb,13266,809828,6,23,54,0e8b63f1e8dbfab5336919b95c2f88734efb10c9e955d7400c8d5be4e78bcabc
+parts/runway.glb,2352,134468,2,10,10,da81f5d84f4e9fb308c84d9952c0afc3e0be0fcd5a0a529e5b7fbae4166d98af

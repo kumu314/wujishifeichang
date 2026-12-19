@@ -1,0 +1,7 @@
+Godot Engine v4.8.stable.official.6b1d9928d - https://godotengine.org
+
+res://assets/airfield.glb  nodes=["Grass", "Runway"]  materials=10  local=[P: (-180.0, -0.440009, -210.0), S: (360.0, 0.603511, 364.0)]
+res://assets/trainer.glb  nodes=["Body", "Wing", "Canopy", "Tail", "Gear", "Prop"]  materials=23  local=[P: (-5.09, -1.6, -3.819999), S: (10.18, 2.94, 8.460002)]
+res://parts/runway.glb  nodes=["Grass", "Runway"]  materials=10  local=[P: (-180.0, -0.440009, -210.0), S: (360.0, 0.603511, 364.0)]
+spawn=(0.0, 1.73, 49.0) tire min Y=0.12999999523163 pavement=0.130 highest marking=0.16350199282169 Prop=(0.0, -0.0, -3.566) sweep=72x5deg min tip clearance=0.36221943795681
+files=3 surfaces=74 errors=0 RESULT=PASS
