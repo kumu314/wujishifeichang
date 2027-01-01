@@ -15,7 +15,8 @@
 
 ## 离线试玩
 
-下载 [FiveFlight_Web.zip](FiveFlight_Web.zip)，完整解压到 D 盘后双击 `Start.cmd`。需要可在命令行运行的 Python 3.9+。也可以使用 `04_Briefing/FiveFlight.mp4` 作为 60 秒无声兜底视频。
+- **只想先看效果（无需安装）**：[打开 60 秒无声演示视频](04_Briefing/FiveFlight.mp4?raw=1)，或先看[全场俯视图](02_Field/preview/02.png)。视频是否在线播放或下载由浏览器决定。
+- **Windows 离线体验**：[下载离线包 FiveFlight_Web.zip](FiveFlight_Web.zip?raw=1)，完整解压到 D 盘后双击 `Start.cmd`。需要可在命令行运行的 Python 3.9+。
 
 场景、配色、编号、展签细部和游戏数值均为美术设计或科普游戏设定。强-5、歼-7、歼-8 只做系列剪影，没有经现场核实的子型号、涂装或精确尺寸。完整事实边界见 [资产与验收清单](04_Briefing/06_资产验收清单.md)。
 
